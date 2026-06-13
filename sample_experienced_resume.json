@@ -1,0 +1,144 @@
+{
+  "contact_info": {
+    "name": "Rajesh Kumar Singh",
+    "email": "rajesh.singh@email.com",
+    "phone": "+91-9876543210",
+    "location": "Bangalore, India",
+    "linkedin": "https://linkedin.com/in/rajeshsingh",
+    "github": "https://github.com/rajeshsingh",
+    "portfolio": "https://rajeshsingh.dev"
+  },
+  "professional_level": "senior",
+  "summary": "Senior Full-Stack Developer with 8+ years of experience designing and implementing scalable web applications and microservices architecture. Proven track record of leading cross-functional teams, mentoring junior developers, and delivering mission-critical projects for Fortune 500 companies. Expertise in cloud technologies, distributed systems, and DevOps practices. Passionate about clean code, system design, and continuous improvement.",
+  "experience": [
+    {
+      "company": "Tech Innovations Inc.",
+      "position": "Senior Software Engineer / Tech Lead",
+      "location": "Bangalore",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "responsibilities": [
+        "Led development of microservices architecture handling 10M+ daily transactions across 50+ services",
+        "Architected and implemented real-time data pipeline processing 2TB+ data daily using Apache Kafka and Spark",
+        "Mentored team of 8 junior and mid-level engineers; established code review standards and best practices",
+        "Reduced API response time by 60% through database optimization and Redis caching strategies",
+        "Designed and implemented CI/CD pipelines using Jenkins and Docker, reducing deployment time by 75%",
+        "Led migration of monolithic application to containerized microservices on Kubernetes",
+        "Established monitoring and alerting system using Prometheus and Grafana for 100+ services"
+      ],
+      "technologies_used": ["Node.js", "Java", "React", "Kubernetes", "Docker", "Apache Kafka", "MongoDB", "PostgreSQL", "Redis", "AWS", "Microservices"],
+      "achievements": [
+        "Received 'Outstanding Technical Leadership' award for successfully leading 3 critical projects",
+        "Designed scalable architecture that supported 500% user growth without performance degradation",
+        "Reduced cloud infrastructure costs by 40% through optimization and reserved instance strategy",
+        "Published 3 technical articles on microservices architecture (10K+ reads)"
+      ]
+    },
+    {
+      "company": "Digital Solutions Ltd.",
+      "position": "Full-Stack Developer",
+      "location": "Bangalore",
+      "start_date": "2019-01",
+      "end_date": "2022-05",
+      "responsibilities": [
+        "Developed and maintained 15+ production web applications serving 500K+ active users",
+        "Implemented payment gateway integration (Stripe, RazorPay) processing 50M+ transactions annually",
+        "Built REST and GraphQL APIs serving mobile and web clients with 99.9% uptime",
+        "Optimized database queries and implemented caching strategies, improving query response time by 70%",
+        "Collaborated with product and design teams to translate requirements into technical solutions",
+        "Conducted code reviews and mentored 3 junior developers"
+      ],
+      "technologies_used": ["Node.js", "React.js", "Express.js", "MongoDB", "PostgreSQL", "Redis", "AWS", "Docker"],
+      "achievements": [
+        "Successfully launched 5 major features used by 100K+ users",
+        "Improved system performance and reduced server costs by 35%",
+        "Zero critical security vulnerabilities during tenure"
+      ]
+    },
+    {
+      "company": "StartUp Ventures",
+      "position": "Junior Software Developer",
+      "location": "Bangalore",
+      "start_date": "2016-06",
+      "end_date": "2018-12",
+      "responsibilities": [
+        "Developed web applications using HTML5, CSS3, JavaScript, and PHP",
+        "Created responsive UI components improving user experience",
+        "Fixed bugs and optimized code for better performance",
+        "Participated in agile development cycle (2-week sprints)"
+      ],
+      "technologies_used": ["JavaScript", "PHP", "jQuery", "MySQL", "Bootstrap", "Git"],
+      "achievements": [
+        "Promoted to Full-Stack role within 18 months based on performance"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Real-time Analytics Dashboard",
+      "description": "Built an enterprise analytics platform processing real-time data from 1000+ sources, providing insights to C-level executives across 50+ companies.",
+      "technologies": ["React", "Node.js", "Apache Kafka", "Elasticsearch", "Grafana", "PostgreSQL"],
+      "highlights": [
+        "Processed 500GB daily data with sub-second query latency",
+        "Designed real-time notification system reducing alert response time by 80%",
+        "Built scalable architecture handling 50K+ concurrent users"
+      ]
+    },
+    {
+      "title": "Fintech Mobile Banking Platform",
+      "description": "Architected complete fintech solution with REST APIs, mobile apps, and admin dashboard for digital banking operations.",
+      "technologies": ["Node.js", "React Native", "PostgreSQL", "AWS", "Stripe API"],
+      "highlights": [
+        "Secured all transactions with end-to-end encryption and OAuth 2.0",
+        "Processed 100M+ transactions with 99.99% uptime",
+        "Supported 2M+ active users across multiple countries"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "skills": ["JavaScript", "Java", "Python", "SQL", "TypeScript", "Golang"]
+    },
+    {
+      "category": "Frontend",
+      "skills": ["React.js", "Vue.js", "Angular", "HTML5", "CSS3", "Redux", "GraphQL Client"]
+    },
+    {
+      "category": "Backend & Databases",
+      "skills": ["Node.js", "Express.js", "Nest.js", "Java Spring", "MongoDB", "PostgreSQL", "MySQL", "Redis", "Elasticsearch"]
+    },
+    {
+      "category": "Cloud & DevOps",
+      "skills": ["AWS", "Azure", "GCP", "Docker", "Kubernetes", "Jenkins", "GitLab CI/CD", "Terraform"]
+    },
+    {
+      "category": "Architecture & Design",
+      "skills": ["Microservices", "System Design", "REST APIs", "GraphQL", "Event-Driven Architecture", "SOLID Principles", "Design Patterns"]
+    },
+    {
+      "category": "Tools & Platforms",
+      "skills": ["Git", "GitHub", "Jira", "Confluence", "Postman", "Datadog", "New Relic", "VS Code"]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect - Professional",
+      "issuing_organization": "Amazon Web Services",
+      "issue_date": "2023-05",
+      "expiration_date": "2025-05"
+    },
+    {
+      "name": "Kubernetes Application Developer (CKAD)",
+      "issuing_organization": "Linux Foundation",
+      "issue_date": "2022-11",
+      "expiration_date": "2025-11"
+    },
+    {
+      "name": "MongoDB Certified Associate Developer",
+      "issuing_organization": "MongoDB",
+      "issue_date": "2021-06"
+    }
+  ],
+  "languages": ["English", "Hindi"]
+}

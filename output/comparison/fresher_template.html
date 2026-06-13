@@ -1,0 +1,231 @@
+
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Priya Sharma - Resume</title>
+            <style>
+                body {
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    line-height: 1.6;
+                    color: #333;
+                    max-width: 900px;
+                    margin: 0 auto;
+                    padding: 20px;
+                    background-color: #f4f4f4;
+                }
+                .container {
+                    background-color: white;
+                    padding: 40px;
+                    border-radius: 5px;
+                    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                }
+                .header {
+                    text-align: center;
+                    margin-bottom: 30px;
+                    border-bottom: 3px solid #2c3e50;
+                    padding-bottom: 20px;
+                }
+                .header h1 {
+                    margin: 0;
+                    font-size: 2.5em;
+                    color: #2c3e50;
+                }
+                .header .contact {
+                    font-size: 0.9em;
+                    color: #666;
+                    margin-top: 10px;
+                }
+                .section {
+                    margin-bottom: 30px;
+                }
+                .section-title {
+                    font-size: 1.3em;
+                    font-weight: bold;
+                    color: #2c3e50;
+                    margin-bottom: 15px;
+                    border-bottom: 2px solid #3498db;
+                    padding-bottom: 8px;
+                }
+                .entry {
+                    margin-bottom: 20px;
+                }
+                .entry-header {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: baseline;
+                    margin-bottom: 5px;
+                }
+                .entry-title {
+                    font-weight: bold;
+                    font-size: 1.1em;
+                    color: #2c3e50;
+                }
+                .entry-meta {
+                    color: #666;
+                    font-size: 0.95em;
+                }
+                .entry-description {
+                    color: #555;
+                    margin-top: 8px;
+                    padding-left: 20px;
+                }
+                .skills-grid {
+                    display: grid;
+                    grid-template-columns: repeat(2, 1fr);
+                    gap: 15px;
+                }
+                .skill-category {
+                    background-color: #ecf0f1;
+                    padding: 15px;
+                    border-radius: 5px;
+                }
+                .skill-category-title {
+                    font-weight: bold;
+                    color: #2c3e50;
+                    margin-bottom: 8px;
+                }
+                .skill-list {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 8px;
+                }
+                .skill-badge {
+                    background-color: #3498db;
+                    color: white;
+                    padding: 5px 12px;
+                    border-radius: 20px;
+                    font-size: 0.9em;
+                }
+                ul {
+                    margin: 10px 0;
+                    padding-left: 20px;
+                }
+                li {
+                    margin-bottom: 5px;
+                }
+                .summary {
+                    background-color: #ecf0f1;
+                    padding: 15px;
+                    border-left: 4px solid #3498db;
+                    border-radius: 3px;
+                    font-style: italic;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <div class="header">
+                    <h1>Priya Sharma</h1>
+                    <div class="contact">
+                        <span>priya.sharma@email.com</span> | 
+                        <span>+91-9876543210</span> | 
+                        <span>Bangalore, India</span>
+        | <span><a href='https://github.com/priyasharma'>GitHub</a></span> | <span><a href='https://linkedin.com/in/priyasharma'>LinkedIn</a></span> 
+                    </div>
+                </div>
+        
+                <div class="section">
+                    <div class="section-title">Professional Summary</div>
+                    <div class="summary">Motivated and enthusiastic B.Tech graduate in Computer Science with a strong foundation in full-stack web development. Passionate about building scalable applications and solving complex technical problems. Quick learner with hands-on experience in modern technologies and agile development practices.</div>
+                </div>
+            
+                <div class="section">
+                    <div class="section-title">Education</div>
+            
+                    <div class="entry">
+                        <div class="entry-header">
+                            <div class="entry-title">Bachelor of Technology in Computer Science and Engineering</div>
+                            <div class="entry-meta">2024</div>
+                        </div>
+                        <div class="entry-meta">Indian Institute of Technology, Delhi</div>
+                <div class='entry-meta'>CGPA: 8.5/10.0</div><ul><li>Secured CGPA of 8.5/10.0 throughout the course</li><li>Recipient of Merit Scholarship for academic excellence</li><li>Active member of coding club - organized 5+ hackathons</li></ul></div></div>
+                <div class="section">
+                    <div class="section-title">Projects</div>
+            
+                    <div class="entry">
+                        <div class="entry-header">
+                            <div class="entry-title">E-commerce Platform (Full Stack)</div>
+                        </div>
+                        <div class="entry-meta">Technologies: React.js, Node.js, MongoDB, Express.js, Stripe API</div>
+                        <div class="entry-description">Developed a complete e-commerce application with product catalog, shopping cart, payment integration, and admin dashboard. Implemented responsive UI and optimized database queries for better performance.</div>
+                <ul><li>Designed and implemented RESTful APIs handling 1000+ daily requests</li><li>Built responsive UI serving 500+ concurrent users</li><li>Integrated Stripe payment gateway with 99.9% success rate</li><li>Optimized MongoDB queries reducing page load time by 40%</li></ul></div>
+                    <div class="entry">
+                        <div class="entry-header">
+                            <div class="entry-title">Real-time Chat Application</div>
+                        </div>
+                        <div class="entry-meta">Technologies: React, Socket.io, Node.js, Firebase, Material-UI</div>
+                        <div class="entry-description">Built a real-time messaging platform with user authentication, group chats, and message history. Used WebSocket for live communication.</div>
+                <ul><li>Implemented real-time messaging with Socket.io</li><li>Created user authentication system with JWT tokens</li><li>Deployed on Heroku with continuous deployment pipeline</li></ul></div>
+                    <div class="entry">
+                        <div class="entry-header">
+                            <div class="entry-title">Task Management Web App</div>
+                        </div>
+                        <div class="entry-meta">Technologies: HTML5, CSS3, JavaScript, Bootstrap</div>
+                        <div class="entry-description">Developed a collaborative task management system with drag-and-drop functionality and real-time updates.</div>
+                </div></div>
+                <div class="section">
+                    <div class="section-title">Skills</div>
+                    <div class="skills-grid">
+            
+                        <div class="skill-category">
+                            <div class="skill-category-title">Programming Languages</div>
+                            <div class="skill-list">
+                <span class='skill-badge'>JavaScript</span><span class='skill-badge'>Python</span><span class='skill-badge'>Java</span><span class='skill-badge'>SQL</span><span class='skill-badge'>HTML5</span><span class='skill-badge'>CSS3</span>
+                            </div>
+                        </div>
+                
+                        <div class="skill-category">
+                            <div class="skill-category-title">Frontend Frameworks</div>
+                            <div class="skill-list">
+                <span class='skill-badge'>React.js</span><span class='skill-badge'>Material-UI</span><span class='skill-badge'>Bootstrap</span><span class='skill-badge'>Tailwind CSS</span>
+                            </div>
+                        </div>
+                
+                        <div class="skill-category">
+                            <div class="skill-category-title">Backend & Databases</div>
+                            <div class="skill-list">
+                <span class='skill-badge'>Node.js</span><span class='skill-badge'>Express.js</span><span class='skill-badge'>MongoDB</span><span class='skill-badge'>MySQL</span><span class='skill-badge'>Firebase</span>
+                            </div>
+                        </div>
+                
+                        <div class="skill-category">
+                            <div class="skill-category-title">Tools & Platforms</div>
+                            <div class="skill-list">
+                <span class='skill-badge'>Git</span><span class='skill-badge'>GitHub</span><span class='skill-badge'>VS Code</span><span class='skill-badge'>Postman</span><span class='skill-badge'>Heroku</span><span class='skill-badge'>AWS</span>
+                            </div>
+                        </div>
+                
+                        <div class="skill-category">
+                            <div class="skill-category-title">Soft Skills</div>
+                            <div class="skill-list">
+                <span class='skill-badge'>Problem Solving</span><span class='skill-badge'>Team Collaboration</span><span class='skill-badge'>Communication</span><span class='skill-badge'>Time Management</span>
+                            </div>
+                        </div>
+                
+                    </div>
+                </div>
+            
+                <div class="section">
+                    <div class="section-title">Certifications</div>
+            
+                    <div class="entry">
+                        <div class="entry-title">The Complete JavaScript Course 2024</div>
+                        <div class="entry-meta">Udemy • 2023-06</div>
+                    </div>
+                
+                    <div class="entry">
+                        <div class="entry-title">React - The Complete Guide</div>
+                        <div class="entry-meta">Udemy • 2023-09</div>
+                    </div>
+                
+                    <div class="entry">
+                        <div class="entry-title">AWS Certified Cloud Practitioner</div>
+                        <div class="entry-meta">Amazon Web Services • 2024-03</div>
+                    </div>
+                </div>
+            </div>
+        </body>
+        </html>
+        

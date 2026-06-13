@@ -1,0 +1,161 @@
+{
+  "contact_info": {
+    "name": "Priya Sharma",
+    "email": "priya.sharma@email.com",
+    "phone": "+91-9876543210",
+    "location": "Bangalore, India",
+    "linkedin": "https://linkedin.com/in/priyasharma",
+    "github": "https://github.com/priyasharma",
+    "portfolio": null
+  },
+  "professional_level": "ProfessionLevel.FRESHER",
+  "summary": "Motivated and enthusiastic B.Tech graduate in Computer Science with a strong foundation in full-stack web development. Passionate about building scalable applications and solving complex technical problems. Quick learner with hands-on experience in modern technologies and agile development practices.",
+  "education": [
+    {
+      "degree": "Bachelor of Technology",
+      "institution": "Indian Institute of Technology, Delhi",
+      "field": "Computer Science and Engineering",
+      "graduation_year": 2024,
+      "cgpa": 8.5,
+      "achievements": [
+        "Secured CGPA of 8.5/10.0 throughout the course",
+        "Recipient of Merit Scholarship for academic excellence",
+        "Active member of coding club - organized 5+ hackathons"
+      ]
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "title": "E-commerce Platform (Full Stack)",
+      "description": "Developed a complete e-commerce application with product catalog, shopping cart, payment integration, and admin dashboard. Implemented responsive UI and optimized database queries for better performance.",
+      "technologies": [
+        "React.js",
+        "Node.js",
+        "MongoDB",
+        "Express.js",
+        "Stripe API"
+      ],
+      "duration": "4 months",
+      "link": "https://github.com/priyasharma/ecommerce-app",
+      "highlights": [
+        "Designed and implemented RESTful APIs handling 1000+ daily requests",
+        "Built responsive UI serving 500+ concurrent users",
+        "Integrated Stripe payment gateway with 99.9% success rate",
+        "Optimized MongoDB queries reducing page load time by 40%"
+      ]
+    },
+    {
+      "title": "Real-time Chat Application",
+      "description": "Built a real-time messaging platform with user authentication, group chats, and message history. Used WebSocket for live communication.",
+      "technologies": [
+        "React",
+        "Socket.io",
+        "Node.js",
+        "Firebase",
+        "Material-UI"
+      ],
+      "duration": "2 months",
+      "link": "https://github.com/priyasharma/chat-app",
+      "highlights": [
+        "Implemented real-time messaging with Socket.io",
+        "Created user authentication system with JWT tokens",
+        "Deployed on Heroku with continuous deployment pipeline"
+      ]
+    },
+    {
+      "title": "Task Management Web App",
+      "description": "Developed a collaborative task management system with drag-and-drop functionality and real-time updates.",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "duration": "1 month",
+      "link": "https://github.com/priyasharma/task-manager",
+      "highlights": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "skills": [
+        "JavaScript",
+        "Python",
+        "Java",
+        "SQL",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "category": "Frontend Frameworks",
+      "skills": [
+        "React.js",
+        "Material-UI",
+        "Bootstrap",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Backend & Databases",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "MySQL",
+        "Firebase"
+      ]
+    },
+    {
+      "category": "Tools & Platforms",
+      "skills": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Postman",
+        "Heroku",
+        "AWS"
+      ]
+    },
+    {
+      "category": "Soft Skills",
+      "skills": [
+        "Problem Solving",
+        "Team Collaboration",
+        "Communication",
+        "Time Management"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "The Complete JavaScript Course 2024",
+      "issuing_organization": "Udemy",
+      "issue_date": "2023-06",
+      "expiration_date": null,
+      "credential_id": null
+    },
+    {
+      "name": "React - The Complete Guide",
+      "issuing_organization": "Udemy",
+      "issue_date": "2023-09",
+      "expiration_date": null,
+      "credential_id": null
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuing_organization": "Amazon Web Services",
+      "issue_date": "2024-03",
+      "expiration_date": null,
+      "credential_id": null
+    }
+  ],
+  "languages": [
+    "English",
+    "Hindi",
+    "Marathi"
+  ],
+  "additional_info": null
+}

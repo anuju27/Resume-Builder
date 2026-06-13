@@ -1,0 +1,52 @@
+# Python dependencies for Resume Builder Agent
+
+# Core Python (3.7+) - No external dependencies required
+# The project uses only Python standard library modules:
+# - dataclasses (Python 3.7+)
+# - enum (Python 3.4+)
+# - json (Python 2.6+)
+# - pathlib (Python 3.4+)
+
+# Optional dependencies for future enhancements:
+
+# For PDF generation (optional)
+# PyPDF2==3.0.1
+# pdfkit==1.0.0
+
+# For enhanced templating (optional)
+# Jinja2==3.1.2
+
+# For REST API (optional)
+# fastapi==0.104.1
+
+# For Web UI (Flask)
+Flask==2.3.3
+Flask-CORS==4.0.0
+# uvicorn==0.24.0
+
+# For database support (optional)
+# sqlalchemy==2.0.23
+# pymongo==4.6.1
+
+# Development dependencies (optional)
+# pytest==7.4.3
+# pytest-cov==4.1.0
+# black==23.12.1
+# flake8==6.1.0
+# mypy==1.7.1
+
+# Installation Instructions:
+# 1. Basic (No external dependencies):
+#    python resume_agent.py resume_data.json
+#
+# 2. With development tools:
+#    pip install pytest pytest-cov black flake8 mypy
+#
+# 3. For future PDF support:
+#    pip install PyPDF2 pdfkit
+#    Also install wkhtmltopdf system package:
+#      macOS: brew install wkhtmltopdf
+#      Ubuntu/Debian: sudo apt-get install wkhtmltopdf
+#      Windows: choco install wkhtmltopdf
+
+Python>=3.7

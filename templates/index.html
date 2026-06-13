@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder - Create Your Professional Resume</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>📄 Resume Builder</h1>
+                <p>Create a professional resume in minutes</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Navigation Tabs -->
+            <div class="tabs-container">
+                <button class="tab-btn active" data-tab="personal">Personal Info</button>
+                <button class="tab-btn" data-tab="education">Education</button>
+                <button class="tab-btn" data-tab="experience">Experience</button>
+                <button class="tab-btn" data-tab="projects">Projects</button>
+                <button class="tab-btn" data-tab="skills">Skills</button>
+                <button class="tab-btn" data-tab="certifications">Certifications</button>
+                <button class="tab-btn" data-tab="preview">Preview & Download</button>
+            </div>
+
+            <!-- Form Sections -->
+            <form id="resumeForm">
+                
+                <!-- Personal Information Tab -->
+                <section id="personal" class="tab-content active">
+                    <h2>Personal Information</h2>
+                    
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" name="name" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input type="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Phone</label>
+                            <input type="tel" name="phone" placeholder="+91-9876543210">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>City/Location</label>
+                            <input type="text" name="location" placeholder="e.g., Bangalore, India">
+                        </div>
+                        <div class="form-group">
+                            <label>Professional Level *</label>
+                            <select name="professional_level" required>
+                                <option value="">Select your level</option>
+                                <option value="fresher">Fresher/Entry Level</option>
+                                <option value="junior">Junior (1-2 years)</option>
+                                <option value="mid">Mid-Level (3-5 years)</option>
+                                <option value="senior">Senior (5+ years)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>LinkedIn Profile</label>
+                            <input type="url" name="linkedin" placeholder="https://linkedin.com/in/yourprofile">
+                        </div>
+                        <div class="form-group">
+                            <label>GitHub Profile</label>
+                            <input type="url" name="github" placeholder="https://github.com/yourprofile">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Portfolio Website</label>
+                        <input type="url" name="portfolio" placeholder="https://yourportfolio.com">
+                    </div>
+
+                    <div class="button-group">
+                        <button type="button" class="btn-next" onclick="switchTab('education')">Next →</button>
+                    </div>
+                </section>
+
+                <!-- Education Tab -->
+                <section id="education" class="tab-content">
+                    <h2>Education</h2>
+                    <div id="educationList"></div>
+                    <button type="button" class="btn-add" onclick="addEducation()">+ Add Education</button>
+                    <div class="button-group">
+                        <button type="button" class="btn-prev" onclick="switchTab('personal')">← Previous</button>
+                        <button type="button" class="btn-next" onclick="switchTab('experience')">Next →</button>
+                    </div>
+                </section>
+
+                <!-- Experience Tab -->
+                <section id="experience" class="tab-content">
+                    <h2>Work Experience</h2>
+                    <div id="experienceList"></div>
+                    <button type="button" class="btn-add" onclick="addExperience()">+ Add Experience</button>
+                    <div class="button-group">
+                        <button type="button" class="btn-prev" onclick="switchTab('education')">← Previous</button>
+                        <button type="button" class="btn-next" onclick="switchTab('projects')">Next →</button>
+                    </div>
+                </section>
+
+                <!-- Projects Tab -->
+                <section id="projects" class="tab-content">
+                    <h2>Projects</h2>
+                    <div id="projectsList"></div>
+                    <button type="button" class="btn-add" onclick="addProject()">+ Add Project</button>
+                    <div class="button-group">
+                        <button type="button" class="btn-prev" onclick="switchTab('experience')">← Previous</button>
+                        <button type="button" class="btn-next" onclick="switchTab('skills')">Next →</button>
+                    </div>
+                </section>
+
+                <!-- Skills Tab -->
+                <section id="skills" class="tab-content">
+                    <h2>Skills</h2>
+                    <div id="skillsList"></div>
+                    <button type="button" class="btn-add" onclick="addSkillCategory()">+ Add Skill Category</button>
+                    <div class="button-group">
+                        <button type="button" class="btn-prev" onclick="switchTab('projects')">← Previous</button>
+                        <button type="button" class="btn-next" onclick="switchTab('certifications')">Next →</button>
+                    </div>
+                </section>
+
+                <!-- Certifications Tab -->
+                <section id="certifications" class="tab-content">
+                    <h2>Certifications & Courses</h2>
+                    <div id="certificationsList"></div>
+                    <button type="button" class="btn-add" onclick="addCertification()">+ Add Certification</button>
+                    <div class="button-group">
+                        <button type="button" class="btn-prev" onclick="switchTab('skills')">← Previous</button>
+                        <button type="button" class="btn-next" onclick="switchTab('preview')">Next →</button>
+                    </div>
+                </section>
+
+                <!-- Preview & Download Tab -->
+                <section id="preview" class="tab-content">
+                    <h2>Preview & Download</h2>
+                    
+                    <div class="preview-controls">
+                        <button type="button" class="btn-primary" onclick="generatePreview()">👁️ Generate Preview</button>
+                        <button type="button" class="btn-success" onclick="loadSample('fresher')">📋 Load Sample (Fresher)</button>
+                        <button type="button" class="btn-success" onclick="loadSample('experienced')">📋 Load Sample (Experienced)</button>
+                    </div>
+
+                    <div id="previewContainer" class="preview-container" style="display: none;">
+                        <div class="preview-header">
+                            <h3>Resume Preview</h3>
+                            <button type="button" class="btn-download" onclick="downloadResume()">⬇️ Download All Formats</button>
+                        </div>
+                        <div id="previewContent" class="preview-content"></div>
+                    </div>
+
+                    <div class="download-options" id="downloadOptions" style="display: none;">
+                        <h3>Download Format</h3>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="format" value="html" checked> HTML (Professional)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="format" value="markdown" checked> Markdown (Version Control)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="format" value="json" checked> JSON (Data)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="format" value="text"> Text (Plain)
+                        </label>
+                    </div>
+
+                    <div class="button-group">
+                        <button type="button" class="btn-prev" onclick="switchTab('certifications')">← Previous</button>
+                    </div>
+                </section>
+
+            </form>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Resume Builder © 2026 | Create Professional Resumes in Minutes</p>
+        </footer>
+    </div>
+
+    <!-- Notification -->
+    <div id="notification" class="notification"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
